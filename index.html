@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#091322">
+    <meta name="description" content="Atuação jurídica pautada pela ética, clareza e rigor técnico, com atendimento personalizado para diferentes áreas do Direito.">
+    <title>Helena Martins | Advocacia &amp; Consultoria Jurídica</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=Playfair+Display:ital,wght@0,400..700;1,400..600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/areas.css">
+    <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="css/process.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/footer.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Ir para o conteúdo principal</a>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="#inicio" aria-label="Página inicial">
+          <span class="brand-mark" aria-hidden="true" data-copy="professional.initials"></span>
+          <span class="brand-copy">
+            <span class="brand-name" data-copy="professional.name"></span>
+            <span class="brand-description" data-copy="professional.brandDescription"></span>
+          </span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" data-menu-toggle>
+          <span class="sr-only" data-copy="labels.openMenu"></span>
+          <span class="menu-toggle-lines" aria-hidden="true"><i></i><i></i></span>
+        </button>
+        <nav class="primary-navigation" id="primary-navigation" aria-label="Navegação principal" data-navigation>
+          <ul class="navigation-links" data-navigation-links></ul>
+          <a class="button button-gold header-cta" data-cta href="#contato"></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section-anchor" id="inicio">
+        <div class="hero-backdrop" aria-hidden="true"></div>
+        <div class="container hero-container">
+          <div class="hero-layout">
+            <div class="hero-copy reveal">
+              <p class="eyebrow eyebrow-on-dark"><span class="eyebrow-rule"></span><span data-copy="hero.eyebrow"></span></p>
+              <h1 data-copy="hero.title"></h1>
+              <p class="hero-description" data-copy="hero.description"></p>
+              <div class="hero-actions">
+                <a class="button button-gold hero-cta" data-cta href="#contato">
+                  <span></span>
+                  <svg class="button-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <a class="button button-ghost-light" href="#areas">
+                  <span data-copy="hero.secondaryCta"></span>
+                </a>
+              </div>
+              <div class="hero-note">
+                <svg class="note-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span data-copy="hero.note"></span>
+              </div>
+            </div>
+
+            <div class="hero-visual reveal">
+              <div class="hero-frame-ornament" aria-hidden="true"></div>
+              <div class="hero-image-frame">
+                <img data-image="hero" alt="" width="520" height="620" fetchpriority="high">
+                <div class="image-caption-card">
+                  <span class="caption-badge" data-copy="hero.imageTag"></span>
+                  <p data-copy="hero.imageCaption"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <ul class="hero-pillars reveal" data-hero-pillars aria-label="Pilares de atuação"></ul>
+        </div>
+      </section>
+
+      <section class="areas section-pad section-anchor" id="areas">
+        <div class="container">
+          <div class="section-heading section-heading-split reveal">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-rule"></span><span data-copy="areas.eyebrow"></span></p>
+              <h2 data-copy="areas.title"></h2>
+            </div>
+            <p class="section-intro" data-copy="areas.intro"></p>
+          </div>
+
+          <div class="areas-toolbar reveal" data-areas-toolbar hidden>
+            <div class="areas-filters" role="group" aria-label="Filtrar áreas de atuação" data-area-filters></div>
+            <p class="areas-count" data-area-count aria-live="polite"></p>
+          </div>
+
+          <div class="areas-carousel reveal" aria-roledescription="carrossel">
+            <div class="area-grid" data-area-grid></div>
+            <div class="areas-slider-controls" data-slider-controls>
+              <button class="slider-arrow" type="button" data-slider-prev aria-label="Área anterior">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="slider-dots" data-slider-dots aria-label="Indicadores de áreas"></div>
+              <button class="slider-arrow" type="button" data-slider-next aria-label="Próxima área">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="areas-footnote reveal">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M12 11v5M12 8h.01" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg>
+            <p data-copy="areas.footnote"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section-pad section-anchor" id="sobre">
+        <div class="container about-layout">
+          <div class="about-visual reveal">
+            <div class="about-image-accent" aria-hidden="true"></div>
+            <div class="about-image-frame">
+              <img data-image="about" alt="" width="480" height="580" loading="lazy">
+            </div>
+            <div class="about-image-label">
+              <span class="about-label-initials" aria-hidden="true" data-copy="professional.initials"></span>
+              <span>
+                <strong data-copy="professional.name"></strong>
+                <small data-copy="professional.oab"></small>
+              </span>
+            </div>
+          </div>
+
+          <div class="about-copy reveal">
+            <p class="eyebrow"><span class="eyebrow-rule"></span><span data-copy="about.eyebrow"></span></p>
+            <h2 data-copy="about.title"></h2>
+            <blockquote class="about-lead" data-copy="about.lead"></blockquote>
+            <p class="about-description" data-copy="about.description"></p>
+            <div class="about-credentials">
+              <div class="credential-card">
+                <span class="credential-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 3L2 8l10 5 10-5-10-5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M6 10.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span>
+                  <strong data-copy="about.educationLabel"></strong>
+                  <small data-copy="about.education"></small>
+                </span>
+              </div>
+              <div class="credential-card">
+                <span class="credential-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 3l8 3.5V12c0 4.8-3.4 8.5-8 10-4.6-1.5-8-5.2-8-10V6.5L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span>
+                  <strong data-copy="about.valuesLabel"></strong>
+                  <small data-copy="about.values"></small>
+                </span>
+              </div>
+            </div>
+            <a class="text-link" data-cta href="#contato">
+              <span></span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="process section-pad section-anchor" id="como-funciona">
+        <div class="container">
+          <div class="section-heading section-heading-centered reveal">
+            <p class="eyebrow eyebrow-on-dark"><span class="eyebrow-rule"></span><span data-copy="process.eyebrow"></span><span class="eyebrow-rule"></span></p>
+            <h2 data-copy="process.title"></h2>
+            <p class="section-intro" data-copy="process.intro"></p>
+          </div>
+          <ol class="timeline reveal" data-timeline></ol>
+          <div class="process-cta reveal">
+            <a class="button button-gold" data-cta href="#contato">
+              <span></span>
+              <svg class="button-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section-pad section-anchor" id="contato">
+        <div class="container">
+          <div class="contact-heading reveal">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-rule"></span><span data-copy="contact.eyebrow"></span></p>
+              <h2 data-copy="contact.title"></h2>
+            </div>
+            <p data-copy="contact.intro"></p>
+          </div>
+
+          <div class="contact-layout">
+            <div class="contact-details reveal">
+              <div class="contact-list">
+                <a class="contact-item" data-contact="address" href="#localizacao">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 21s-6-5.2-6-10a6 6 0 1 1 12 0c0 4.8-6 10-6 10Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="12" cy="11" r="2.2" stroke="currentColor" stroke-width="1.5"/></svg>
+                  </span>
+                  <span><small data-copy="contact.addressLabel"></small><strong data-copy="professional.address"></strong></span>
+                  <svg class="contact-item-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <div class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v5l3.5 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                  <span><small data-copy="contact.hoursLabel"></small><strong data-copy="professional.hours"></strong></span>
+                </div>
+                <a class="contact-item" data-contact="email">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                  <span><small data-copy="contact.emailLabel"></small><strong data-copy="professional.email"></strong></span>
+                  <svg class="contact-item-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <a class="contact-item" data-contact="phone">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                  <span><small data-copy="contact.phoneLabel"></small><strong data-copy="professional.phone"></strong></span>
+                  <svg class="contact-item-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+
+              <div class="contact-direct">
+                <div class="contact-direct-copy">
+                  <strong data-copy="contact.directTitle"></strong>
+                  <p data-copy="contact.directDescription"></p>
+                </div>
+                <a class="button button-gold" data-cta href="#contato"></a>
+              </div>
+            </div>
+
+            <div class="location-card reveal" id="localizacao">
+              <img data-image="location" alt="" width="640" height="540" loading="lazy">
+              <span class="location-caption" data-copy="contact.locationCaption"></span>
+              <div class="location-overlay">
+                <span class="location-pin" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 21s-6-5.2-6-10a6 6 0 1 1 12 0c0 4.8-6 10-6 10Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="12" cy="11" r="2.2" stroke="currentColor" stroke-width="1.5"/></svg>
+                </span>
+                <div>
+                  <strong data-copy="contact.locationTitle"></strong>
+                  <span data-copy="professional.address"></span>
+                </div>
+                <a class="location-map-link" data-directions aria-label="Abrir endereço no mapa em nova aba" target="_blank" rel="noreferrer">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-main">
+          <div class="footer-brand">
+            <a class="brand brand-footer" href="#inicio">
+              <span class="brand-mark" aria-hidden="true" data-copy="professional.initials"></span>
+              <span class="brand-copy">
+                <span class="brand-name" data-copy="professional.name"></span>
+                <span class="brand-description" data-copy="professional.brandDescription"></span>
+              </span>
+            </a>
+            <p data-copy="footer.description"></p>
+            <div class="footer-social">
+              <h2 data-copy="footer.socialTitle"></h2>
+              <ul data-footer-social></ul>
+            </div>
+          </div>
+          <div class="footer-registration">
+            <h2 data-copy="footer.registrationTitle"></h2>
+            <p data-copy="professional.oab"></p>
+            <a data-contact="email">
+              <span data-copy="professional.email"></span>
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-notice">
+          <span class="notice-symbol" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.75"/><path d="M12 11v5M12 8h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </span>
+          <p data-copy="footer.notice"></p>
+        </div>
+        <div class="footer-bottom">
+          <span data-copy="footer.copyright"></span>
+          <a href="#privacy-policy" data-privacy-open data-copy="footer.privacy"></a>
+          <a class="back-to-top" href="#inicio">
+            <span data-copy="footer.backToTop"></span>
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 13V3M8 3L3.5 7.5M8 3L12.5 7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <dialog class="privacy-dialog" id="privacy-policy" aria-labelledby="privacy-title">
+      <div class="privacy-dialog-content">
+        <button class="privacy-close" type="button" data-privacy-close aria-label="Fechar política de privacidade">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg>
+        </button>
+        <p class="eyebrow"><span class="eyebrow-rule"></span><span data-copy="footer.privacyEyebrow"></span></p>
+        <h2 id="privacy-title" data-copy="footer.privacyTitle"></h2>
+        <p data-copy="footer.privacyText"></p>
+        <a class="text-link" data-contact="email">
+          <span data-copy="footer.privacyContact"></span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </dialog>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
